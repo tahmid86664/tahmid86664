@@ -1,19 +1,73 @@
-<h1 align="center">Hey 👋, I'm Khandokar Muhammad Mustafa Tahmid</h1>
-<h3 align="center">Backend Engineer | Full Stack Engineer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tahmid86664&label=Profile%20views&color=0e75b6&style=flat" alt="tahmid86664" /> </p>
-
-- 📫 How to reach me **tahmidkhandokar82@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tahmid-khandokar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tahmid-khandokar" height="30" width="40" /></a>
-<a href="https://fb.com/tahmidkhandokar82" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tahmidkhandokar82" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="Tahmid Khandokar — Software Engineer. Building reliable software and owning the outcome. Dhaka, Bangladesh. 4+ years of professional experience." width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tahmid-khandokar/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:tahmidkhandokar82@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tahmid86664?tab=repositories">Repositories</a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tahmid86664&show_icons=true&locale=en&layout=compact" alt="tahmid86664" /></p>
+<p align="center"><strong>Open to Software Engineer, Senior Backend Engineer, and Full-Stack Engineering opportunities.</strong></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tahmid86664&show_icons=true&locale=en" alt="tahmid86664" /></p>
+---
+
+## About me
+
+I'm a software engineer focused on the systems behind real products: backend architecture, APIs, data, security, integrations, and production infrastructure. I enjoy taking ownership from the first technical decision to the final deployment.
+
+I currently work as an independent software engineering consultant, bringing hands-on experience across commercial products and independent projects.
+
+**I believe technologies are tools, not boundaries.** What matters is understanding the problem, choosing the right approach, and delivering software that is reliable, maintainable, and useful.
+
+## What I do
+
+| Engineering focus | What I bring |
+| :--- | :--- |
+| **Backend & system design** | Modular architecture, API contracts, database design, caching, authentication, and complex business logic. |
+| **Product engineering** | End-to-end web and mobile features, integrations, payment flows, and cross-team technical ownership. |
+| **Cloud & reliability** | Containerized delivery, CI/CD, Kubernetes deployments, secure infrastructure, and production debugging. |
+| **Applied AI** | LLM integration, retrieval workflows, agentic actions with user approval, and human-led AI-assisted development. |
+
+## Selected engineering work
+
+Some of my most meaningful work was delivered in commercial or client environments. The projects below highlight my contributions; not all source code is public.
+
+| Project | Engineering contribution |
+| :--- | :--- |
+| **Star Electronics ERP** — in daily use | Designed and implemented multi-location inventory, purchases, sales, stock transfers, role-based access, and reporting as the primary developer in a two-person team. |
+| **Tomozi** — independent project | Building a privacy-focused productivity application with client-side encryption, a protected vault, and a multi-provider AI companion that can perform approved workspace actions. |
+| **Cressida Moree** — UK client project | Defined architecture and engineering standards for an e-commerce platform; implemented CI/CD verification and image publishing across four application repositories and deployed the workloads to Kubernetes. |
+| **Australian RTO Student Management System** | Built a dedicated Java/Spring Boot USI integration service using SOAP and machine-credential authentication, exposed REST endpoints, and integrated training.gov.au course and qualification data through Node.js. |
+| **PadelMates** | Worked on payment workflows, Stripe Connect, split payments, refunds, booking APIs, Redis caching, and an internal finance portal. |
+| **ExamBinary & Fairviews** | Developed AI-powered assessment, question-generation, evaluation, hybrid job-matching, and mock interview workflows. |
+
+## How I work with AI
+
+<p align="center">
+  <img src="./assets/engineering-workflow.png" alt="Human-led engineering workflow: explore the repository, plan the implementation, build with AI assistance, verify through review and testing, then ship controlled releases." width="100%" />
+</p>
+
+I use **OpenAI Codex** as my primary coding agent and have also worked with **Claude Code** and **Cursor**. These tools support repository analysis, implementation planning, coding, test creation, and debugging.
+
+I remain responsible for system design, implementation decisions, code review, manual validation, and the quality of the final result. AI helps me move faster; it doesn't replace engineering judgment.
+
+## Engineering toolkit
+
+| Area | Technologies I have worked with |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python · Java |
+| **Backend** | Node.js · Express.js · NestJS · FastAPI · Spring Boot · REST · SOAP · WebSocket |
+| **Frontend & mobile** | React · Next.js · React Native · Expo |
+| **Data** | PostgreSQL · MongoDB · Redis · Prisma · Sequelize · Mongoose |
+| **Infrastructure** | Docker · Kubernetes · GitHub Actions · AWS · Azure · DigitalOcean · Cloudflare · Linux · Nginx |
+| **Integrations & AI** | Stripe Connect · bKash · TAP Payments · OpenAI APIs · LLMs · vector embeddings · OCR |
+| **AI-assisted engineering** | OpenAI Codex · Claude Code · Cursor |
+
+## What I'm exploring next
+
+- Deeper distributed systems, infrastructure automation, and site reliability engineering.
+- Secure, permission-aware agentic AI and practical automation.
+- More reproducible engineering workflows and production-ready software design.
